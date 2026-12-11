@@ -31,6 +31,8 @@ a {
     text-decoration: none;
 }
 
+/* Шапка */
+
 .header {
     min-height: 75px;
     padding: 18px 7%;
@@ -328,6 +330,69 @@ h2 em {
     font-size: 14px;
 }
 
+/* Полезное и партнёры */
+
+.partners {
+    background:
+        radial-gradient(ellipse at 15% 20%, #343c3030, transparent 45%),
+        #1c211e;
+}
+
+.partners-intro {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 15px;
+    margin-top: -20px;
+    margin-bottom: 35px;
+}
+
+.partners .cards {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.partner-invite {
+    margin-top: 55px;
+    padding: 45px;
+    background: #252b27;
+    border: 1px solid #e8873560;
+    position: relative;
+    overflow: hidden;
+}
+
+.partner-invite::after {
+    content: "♫";
+    position: absolute;
+    right: 35px;
+    bottom: -55px;
+    color: #e8873515;
+    font-family: 'Oswald', sans-serif;
+    font-size: 190px;
+    line-height: 1;
+    pointer-events: none;
+}
+
+.partner-invite .eyebrow {
+    margin-bottom: 18px;
+}
+
+.partner-invite h3 {
+    max-width: 650px;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 20px;
+}
+
+.partner-invite > p:not(.eyebrow) {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.partner-invite .button {
+    position: relative;
+    z-index: 1;
+}
+
 /* Контакты */
 
 .contact {
@@ -413,6 +478,10 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .partners .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
     .section {
         padding: 75px 7%;
     }
@@ -481,7 +550,8 @@ footer {
         display: none;
     }
 
-    .cards {
+    .cards,
+    .partners .cards {
         grid-template-columns: 1fr;
     }
 
@@ -509,6 +579,16 @@ footer {
 
     .about-text h3 {
         font-size: 28px;
+    }
+
+    .partner-invite {
+        padding: 30px 22px;
+        margin-top: 35px;
+    }
+
+    .partner-invite::after {
+        right: 5px;
+        font-size: 120px;
     }
 
     .contacts {
